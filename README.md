@@ -103,12 +103,12 @@ const Faraz_Hussain = {
 
 | Project | Description |
 | :--- | :--- |
-| **[chatwell-therapist-bot](https://github.com/asteroidcrib729/chatwell-therapist-bot)** | An AI-powered personal therapist chatbot built using Natural Language Processing (NLP) and LLMs to deliver conversational mental health support and empathetic guidance. |
+| **[havenfield-next-web-app](https://github.com/asteroidcrib729/havenfield-next-web-app)** | A modern, full-stack Next.js web application for luxury real estate, featured property showcases, admin access, content operations, and property media authoring. |
+| **[catanova-lms](https://github.com/asteroidcrib729/catanova-lms)** | A modern, full-stack library management system for cataloging, circulation tracking, account management, engagement analytics, and financial reporting, built with Python, PostgreSQL/Supabase, and a Next.js web application. |
 | **[cold-mailing-tool](https://github.com/asteroidcrib729/cold-mailing-tool)** | Python B2B cold outreach &amp; email automation desktop tool powered by Google Gemini AI. Features a Qt GUI &amp; CLI, CSV batch importing, dynamic templating, Google &amp; Microsoft OAuth 2.0 / SMTP delivery with rate throttling, and SQLite campaign tracking. |
-| **[serein-vault](https://github.com/asteroidcrib729/serein-vault)** | An academic Python/Tkinter desktop vault for encrypting files and messages, with encrypted SQLite storage, local accounts, recovery keys, and a dark interface. |
-| **[network-packet-sniffer](https://github.com/asteroidcrib729/network-packet-sniffer)** | A Python-based network packet sniffer featuring a GUI implementation for capturing and logging network traffic. |
+| **[job-finder-app](https://github.com/asteroidcrib729/job-finder-app)** | Automated job search engine that scrapes listings across platforms (LinkedIn, JobSpy, Rozee, RSS), evaluates job relevance against candidate resume profiles, and delivers real-time notifications via Discord using GitHub Actions workflows. |
 | **[smart-road-vision-system](https://github.com/asteroidcrib729/smart-road-vision-system)** | An AI-powered real-time traffic surveillance and enforcement platform featuring multi-camera vehicle tracking, TransReID, Automatic Number Plate Recognition (ANPR), and safety violation detection paired with a Next.js analytics dashboard. |
-| **[portfolio-next-web-app](https://github.com/asteroidcrib729/portfolio-next-web-app)** | A responsive, high-performance personal developer portfolio web application built with Next.js, TypeScript, and Tailwind CSS, featuring dark mode, privacy controls, comprehensive testing, and automated CI/CD quality workflows. |
+| **[urban-aqi-prediction](https://github.com/asteroidcrib729/urban-aqi-prediction)** | Next-day PM2.5 &amp; winter smog forecasting across 30 Pakistani cities using CAMS air quality, ERA5 weather, and interactive Folium dashboard |
 
 <!-- FEATURED-PROJECTS:END -->
 
