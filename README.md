@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3192,100:1BFFFF&height=200&section=header&text=Faraz%20Hussain&fontSize=50&fontColor=ffffff&animation=none&fontAlignY=35&desc=Full-Stack%20%26%20AI%20Engineer%20%7C%20Karachi,%20Pakistan&descAlignY=55&descSize=18" width="100%" alt="Faraz Hussain Header Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3192,100:1BFFFF&height=200&section=header&text=Faraz%20Hussain&fontSize=50&fontColor=ffffff&animation=none&fontAlignY=35&desc=Full-Stack%20%26amp%3B%20AI%20Engineer%20%7C%20Karachi,%20Pakistan&descAlignY=55&descSize=18" width="100%" alt="Faraz Hussain Header Banner"/>
 
   <a href="https://www.linkedin.com/in/faraz-hussain-mirbahar/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
