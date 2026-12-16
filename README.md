@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3192,100:1BFFFF&height=200&section=header&text=Faraz%20Hussain&fontSize=50&fontColor=ffffff&animation=none&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Karachi,%20Pakistan&descAlignY=55&descSize=18" width="100%" alt="Faraz Hussain Header Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3192,100:1BFFFF&height=200&section=header&text=Faraz%20Hussain&fontSize=50&fontColor=ffffff&animation=none&fontAlignY=35&desc=Full-Stack%20%26%20AI%20Engineer%20%7C%20Karachi,%20Pakistan&descAlignY=55&descSize=18" width="100%" alt="Faraz Hussain Header Banner"/>
 
   <a href="https://www.linkedin.com/in/faraz-hussain-mirbahar/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -24,24 +24,24 @@
 
 ```js
 const Faraz_Hussain = {
-  role: 'Full-Stack Developer',
+  role: 'Full-Stack & AI Engineer',
   location: 'Karachi, Pakistan',
+  portfolio: 'https://faraz-hussain-portfolio.vercel.app',
   background: 'Software Engineering Graduate',
   currentFocus: [
-    'Full-Stack Web Development (FastAPI, Next.js, React)',
-    'Relational & Cloud Databases (PostgreSQL, Supabase, T-SQL)',
-    'Secure Authentication & API Architecture',
-    'AI-Assisted Development Workflows',
+    'Full-Stack Web Systems (Next.js, React, TypeScript, FastAPI)',
+    'AI & Data Engineering (LangChain, XGBoost, Time-Series Forecasting)',
+    'Relational & Cloud Databases (PostgreSQL, Prisma, Supabase, T-SQL)',
+    'Automated Testing & CI/CD (Playwright, Pytest, Docker, GitHub Actions)',
   ],
   openTo: [
-    'Freelance & Contract Opportunities',
+    'Full-Time & Remote Roles (Junior Full-Stack, Backend, AI & Data Engineer)',
     'Open-Source & Collaborative Engineering',
-    'Impactful Backend & Full-Stack Projects',
+    'High-Impact Freelance & Contract Engineering',
   ],
-  aspirations: [
-    'Long-Term Engineering Excellence & Financial Independence',
-    "Fully-Funded Master's Degree Abroad",
-    'Strategic Real Estate & Tech Investments',
+  engineeringGoals: [
+    'Shipping Reliable Production Web, API & AI Applications',
+    'End-to-End Automated Testing, Observability & Clean Architecture',
   ],
 };
 ```
@@ -65,6 +65,10 @@ const Faraz_Hussain = {
   <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django"/>
   <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="TailwindCSS"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat-square&logo=python&logoColor=white" alt="XGBoost"/>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright"/>
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest"/>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
 </div>
@@ -73,11 +77,14 @@ const Faraz_Hussain = {
 
 <div align="center">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
   <img src="https://img.shields.io/badge/SQL_Server-CC292B?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
   <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white" alt="uv"/>
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS"/>
   <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
@@ -106,6 +113,16 @@ const Faraz_Hussain = {
 <!-- FEATURED-PROJECTS:END -->
 
 <!-- prettier-ignore-end -->
+
+### 🚀 Live Production Deployments
+
+| Application                                                                               | Stack                                                                    | Overview                                                                                                                                            | Live Demo                                                                        |
+| :---------------------------------------------------------------------------------------- | :----------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------- |
+| **[havenfield-next-web-app](https://github.com/asteroidcrib729/havenfield-next-web-app)** | Next.js, React, TypeScript, Tailwind CSS v4, Prisma, PostgreSQL          | Luxury real estate platform with featured property showcases, admin access, content operations, and property media authoring.                       | [havenfieldre.vercel.app](https://havenfieldre.vercel.app)                       |
+| **[catanova-lms](https://github.com/asteroidcrib729/catanova-lms)**                       | Python, Next.js, TypeScript, Tailwind CSS, PostgreSQL, Supabase          | Full-stack library management system for cataloging, circulation tracking, account management, engagement analytics, and financial reporting.       | [catanova.vercel.app](https://catanova.vercel.app)                               |
+| **[8x-life-redesign](https://github.com/asteroidcrib729/8x-life-redesign)**               | Next.js 16, TypeScript, Tailwind CSS v4, Prisma Postgres                 | Editorial-style redesign of 8x.life with responsive typography and Prisma Postgres persistence.                                                     | [8x-life-faraz.vercel.app](https://8x-life-faraz.vercel.app)                     |
+| **[dhs-next-web-app](https://github.com/asteroidcrib729/dhs-next-web-app)**               | Next.js, React, TypeScript, Tailwind CSS, Prisma, PostgreSQL, BetterAuth | Corporate platform featuring a private editorial studio, blog and case study publishing, SEO controls, Resend notifications, and opt-out analytics. | [digitalhorizonsystems.vercel.app](https://digitalhorizonsystems.vercel.app)     |
+| **[portfolio-next-web-app](https://github.com/asteroidcrib729/portfolio-next-web-app)**   | Next.js, TypeScript, Tailwind CSS                                        | Personal developer portfolio featuring dark mode, privacy controls, testing, and automated CI/CD workflows.                                         | [faraz-hussain-portfolio.vercel.app](https://faraz-hussain-portfolio.vercel.app) |
 
 ---
 
