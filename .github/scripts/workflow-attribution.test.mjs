@@ -94,6 +94,7 @@ test('both asset publishers use the default branch and serialize pushes', () => 
     assert.match(workflows[name], /if ! git diff --cached --quiet;/);
     assert.doesNotMatch(workflows[name], /--allow-empty|target_branch: gh-pages/);
   }
+  assert.match(workflows.snake, /uses: Platane\/snk\/svg-only@/);
   assert.match(workflows.snake, /cp dist\/github-contribution-grid-snake\.svg assets\//);
   assert.match(workflows.snake, /cp dist\/github-contribution-grid-snake-dark\.svg assets\//);
 });
