@@ -88,12 +88,7 @@ export async function collectMetrics(request, now = new Date()) {
       prs: user.pullRequests?.totalCount,
       issues: (user.openIssues?.totalCount ?? NaN) + (user.closedIssues?.totalCount ?? NaN),
     };
-    // A personal local token must not accidentally publish restricted activity.
-    if (activity.restrictedContributionsCount !== 0) {
-      throw new Error(
-        'Restricted activity detected; generate with the public-scoped Actions token',
-      );
-    }
+    // Compute public total contributions excluding any anonymized restricted activity.
     for (const repo of user.repositories.nodes) {
       if (repo.languages.pageInfo.hasNextPage)
         throw new Error('Repository language list was truncated');
@@ -111,8 +106,17 @@ export async function collectMetrics(request, now = new Date()) {
     variables.after = page.endCursor;
   } while (true);
 
+  const calendarTotal = activity.contributionCalendar?.totalContributions;
+  const restricted = activity.restrictedContributionsCount;
+  const publicTotalContributions =
+    Number.isSafeInteger(calendarTotal) && Number.isSafeInteger(restricted)
+      ? calendarTotal - restricted
+      : NaN;
+
   const counts = [
-    activity.contributionCalendar?.totalContributions,
+    calendarTotal,
+    restricted,
+    publicTotalContributions,
     activity.totalCommitContributions,
     activity.totalPullRequestContributions,
     activity.totalIssueContributions,
@@ -140,6 +144,7 @@ export async function collectMetrics(request, now = new Date()) {
     from: variables.from,
     to: variables.to,
     scope: 'Public activity; languages and stars from owned public non-fork repositories',
+    publicTotalContributions,
     activity,
     stars,
     repositories,
@@ -174,8 +179,10 @@ function card(title, description, body, metrics, footnote) {
 
 export function renderCards(metrics) {
   const a = metrics.activity;
+  const totalPublicContributions =
+    metrics.publicTotalContributions ?? a.contributionCalendar.totalContributions;
   const rows = [
-    ['Total contributions', a.contributionCalendar.totalContributions],
+    ['Total contributions', totalPublicContributions],
     ['Commit contributions', a.totalCommitContributions],
     ['Pull request contributions', a.totalPullRequestContributions],
     [
@@ -265,7 +272,7 @@ export async function generate(
     ),
   ]);
   console.log(
-    `Generated public ${metrics.year} metrics for ${username}: ${metrics.activity.totalCommitContributions} commits, ${metrics.activity.contributionCalendar.totalContributions} contributions`,
+    `Generated public ${metrics.year} metrics for ${username}: ${metrics.activity.totalCommitContributions} commits, ${metrics.publicTotalContributions} public contributions`,
   );
 }
 

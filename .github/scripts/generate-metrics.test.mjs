@@ -132,7 +132,20 @@ test('escapes language names in SVG and handles an account without code', async 
   assert.doesNotMatch(renderCards(metrics).languages, /NaN|Infinity/);
 });
 
-test('rejects API errors, incomplete data, private counts, and truncated language data', async () => {
+test('excludes restricted private contributions from the public total', async () => {
+  const data = fixture();
+  data.data.user.contributionsCollection.restrictedContributionsCount = 4;
+  data.data.user.contributionsCollection.contributionCalendar.totalContributions = 662;
+  const metrics = await collectMetrics(async () => data);
+  assert.equal(metrics.publicTotalContributions, 658);
+  assert.equal(metrics.activity.restrictedContributionsCount, 4);
+  assert.equal(metrics.activity.contributionCalendar.totalContributions, 662);
+  const { stats } = renderCards(metrics);
+  assert.match(stats, />658</);
+  assert.doesNotMatch(stats, />662</);
+});
+
+test('rejects API errors, incomplete data, invalid counts, and truncated language data', async () => {
   await assert.rejects(
     collectMetrics(async () => ({ errors: [{ message: 'rate limited' }] })),
     /GraphQL/,
@@ -141,11 +154,17 @@ test('rejects API errors, incomplete data, private counts, and truncated languag
     collectMetrics(async () => ({ data: { user: null } })),
     /Incomplete/,
   );
-  const privateData = fixture();
-  privateData.data.user.contributionsCollection.restrictedContributionsCount = 1;
+  const inconsistentRestricted = fixture();
+  inconsistentRestricted.data.user.contributionsCollection.restrictedContributionsCount = 9999;
   await assert.rejects(
-    collectMetrics(async () => privateData),
-    /Restricted/,
+    collectMetrics(async () => inconsistentRestricted),
+    /Invalid metric/,
+  );
+  const negativeRestricted = fixture();
+  negativeRestricted.data.user.contributionsCollection.restrictedContributionsCount = -1;
+  await assert.rejects(
+    collectMetrics(async () => negativeRestricted),
+    /Invalid metric/,
   );
   const truncated = fixture();
   truncated.data.user.repositories.nodes[0].languages.pageInfo.hasNextPage = true;
