@@ -3,12 +3,12 @@
   <desc id="desc">Share of all detected language bytes; top five plus other.</desc>
   <rect width="480" height="284" rx="8" fill="#1a1b27"/>
   <g font-family="Segoe UI, Arial, sans-serif">
-    <g transform="translate(0 -36)"><rect x="24.000" y="58" width="114.952" height="12" fill="#7aa2f7"/>
-    <rect x="138.952" y="58" width="107.570" height="12" fill="#2ac3de"/>
-    <rect x="246.522" y="58" width="81.845" height="12" fill="#e0af68"/>
-    <rect x="328.366" y="58" width="71.889" height="12" fill="#bb9af7"/>
-    <rect x="400.256" y="58" width="15.190" height="12" fill="#9ece6a"/>
-    <rect x="415.446" y="58" width="40.554" height="12" fill="#64748b"/><circle cx="30" cy="99" r="5" fill="#7aa2f7"/>
+    <g transform="translate(0 -36)"><rect x="24.000" y="58" width="114.937" height="12" fill="#7aa2f7"/>
+    <rect x="138.937" y="58" width="107.556" height="12" fill="#2ac3de"/>
+    <rect x="246.493" y="58" width="81.891" height="12" fill="#e0af68"/>
+    <rect x="328.383" y="58" width="71.880" height="12" fill="#bb9af7"/>
+    <rect x="400.263" y="58" width="15.188" height="12" fill="#9ece6a"/>
+    <rect x="415.451" y="58" width="40.549" height="12" fill="#64748b"/><circle cx="30" cy="99" r="5" fill="#7aa2f7"/>
     <text x="44" y="104" fill="#a9b1d6" font-size="14">Python</text>
     <text x="448" y="104" text-anchor="end" fill="#2ac3de" font-size="14">26.61%</text>
     <circle cx="30" cy="127" r="5" fill="#2ac3de"/>
@@ -16,7 +16,7 @@
     <text x="448" y="132" text-anchor="end" fill="#2ac3de" font-size="14">24.90%</text>
     <circle cx="30" cy="155" r="5" fill="#e0af68"/>
     <text x="44" y="160" fill="#a9b1d6" font-size="14">TypeScript</text>
-    <text x="448" y="160" text-anchor="end" fill="#2ac3de" font-size="14">18.95%</text>
+    <text x="448" y="160" text-anchor="end" fill="#2ac3de" font-size="14">18.96%</text>
     <circle cx="30" cy="183" r="5" fill="#bb9af7"/>
     <text x="44" y="188" fill="#a9b1d6" font-size="14">HTML</text>
     <text x="448" y="188" text-anchor="end" fill="#2ac3de" font-size="14">16.64%</text>
@@ -27,6 +27,6 @@
     <text x="44" y="244" fill="#a9b1d6" font-size="14">Other</text>
     <text x="448" y="244" text-anchor="end" fill="#2ac3de" font-size="14">9.39%</text></g>
     <text x="240" y="247" text-anchor="middle" fill="#a9b1d6" font-size="11">22 owned public non-fork repos · All detected bytes</text>
-    <text x="240" y="267" text-anchor="middle" fill="#a9b1d6" font-size="11">Updated 2026-12-20 17:22 UTC · Refresh every 12 hours</text>
+    <text x="240" y="267" text-anchor="middle" fill="#a9b1d6" font-size="11">Updated 2026-12-21 05:50 UTC · Refresh every 12 hours</text>
   </g>
 </svg>
