@@ -3,8 +3,8 @@
   <desc id="desc">Share of all detected language bytes; top five plus other.</desc>
   <rect width="480" height="284" rx="8" fill="#1a1b27"/>
   <g font-family="Segoe UI, Arial, sans-serif">
-    <g transform="translate(0 -36)"><rect x="24.000" y="58" width="114.941" height="12" fill="#7aa2f7"/>
-    <rect x="138.941" y="58" width="105.024" height="12" fill="#2ac3de"/>
+    <g transform="translate(0 -36)"><rect x="24.000" y="58" width="114.940" height="12" fill="#7aa2f7"/>
+    <rect x="138.940" y="58" width="105.025" height="12" fill="#2ac3de"/>
     <rect x="243.965" y="58" width="87.155" height="12" fill="#e0af68"/>
     <rect x="331.120" y="58" width="70.216" height="12" fill="#bb9af7"/>
     <rect x="401.336" y="58" width="14.834" height="12" fill="#9ece6a"/>
@@ -27,6 +27,6 @@
     <text x="44" y="244" fill="#a9b1d6" font-size="14">Other</text>
     <text x="448" y="244" text-anchor="end" fill="#2ac3de" font-size="14">9.22%</text></g>
     <text x="240" y="247" text-anchor="middle" fill="#a9b1d6" font-size="11">24 owned public non-fork repos · All detected bytes</text>
-    <text x="240" y="267" text-anchor="middle" fill="#a9b1d6" font-size="11">Updated 2026-12-26 06:07 UTC · Refresh every 12 hours</text>
+    <text x="240" y="267" text-anchor="middle" fill="#a9b1d6" font-size="11">Updated 2026-12-26 17:43 UTC · Refresh every 12 hours</text>
   </g>
 </svg>
