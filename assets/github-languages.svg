@@ -3,30 +3,30 @@
   <desc id="desc">Share of all detected language bytes; top five plus other.</desc>
   <rect width="480" height="284" rx="8" fill="#1a1b27"/>
   <g font-family="Segoe UI, Arial, sans-serif">
-    <g transform="translate(0 -36)"><rect x="24.000" y="58" width="137.791" height="12" fill="#7aa2f7"/>
-    <rect x="161.791" y="58" width="130.169" height="12" fill="#2ac3de"/>
-    <rect x="291.960" y="58" width="98.603" height="12" fill="#e0af68"/>
-    <rect x="390.563" y="58" width="16.781" height="12" fill="#bb9af7"/>
-    <rect x="407.345" y="58" width="16.521" height="12" fill="#9ece6a"/>
-    <rect x="423.865" y="58" width="32.135" height="12" fill="#64748b"/><circle cx="30" cy="99" r="5" fill="#7aa2f7"/>
+    <g transform="translate(0 -36)"><rect x="24.000" y="58" width="137.369" height="12" fill="#7aa2f7"/>
+    <rect x="161.369" y="58" width="129.770" height="12" fill="#2ac3de"/>
+    <rect x="291.138" y="58" width="99.548" height="12" fill="#e0af68"/>
+    <rect x="390.686" y="58" width="16.794" height="12" fill="#bb9af7"/>
+    <rect x="407.481" y="58" width="16.470" height="12" fill="#9ece6a"/>
+    <rect x="423.951" y="58" width="32.049" height="12" fill="#64748b"/><circle cx="30" cy="99" r="5" fill="#7aa2f7"/>
     <text x="44" y="104" fill="#a9b1d6" font-size="14">Jupyter Notebook</text>
-    <text x="448" y="104" text-anchor="end" fill="#2ac3de" font-size="14">31.90%</text>
+    <text x="448" y="104" text-anchor="end" fill="#2ac3de" font-size="14">31.80%</text>
     <circle cx="30" cy="127" r="5" fill="#2ac3de"/>
     <text x="44" y="132" fill="#a9b1d6" font-size="14">Python</text>
-    <text x="448" y="132" text-anchor="end" fill="#2ac3de" font-size="14">30.13%</text>
+    <text x="448" y="132" text-anchor="end" fill="#2ac3de" font-size="14">30.04%</text>
     <circle cx="30" cy="155" r="5" fill="#e0af68"/>
     <text x="44" y="160" fill="#a9b1d6" font-size="14">TypeScript</text>
-    <text x="448" y="160" text-anchor="end" fill="#2ac3de" font-size="14">22.82%</text>
+    <text x="448" y="160" text-anchor="end" fill="#2ac3de" font-size="14">23.04%</text>
     <circle cx="30" cy="183" r="5" fill="#bb9af7"/>
     <text x="44" y="188" fill="#a9b1d6" font-size="14">JavaScript</text>
-    <text x="448" y="188" text-anchor="end" fill="#2ac3de" font-size="14">3.88%</text>
+    <text x="448" y="188" text-anchor="end" fill="#2ac3de" font-size="14">3.89%</text>
     <circle cx="30" cy="211" r="5" fill="#9ece6a"/>
     <text x="44" y="216" fill="#a9b1d6" font-size="14">Rust</text>
-    <text x="448" y="216" text-anchor="end" fill="#2ac3de" font-size="14">3.82%</text>
+    <text x="448" y="216" text-anchor="end" fill="#2ac3de" font-size="14">3.81%</text>
     <circle cx="30" cy="239" r="5" fill="#64748b"/>
     <text x="44" y="244" fill="#a9b1d6" font-size="14">Other</text>
-    <text x="448" y="244" text-anchor="end" fill="#2ac3de" font-size="14">7.44%</text></g>
-    <text x="240" y="247" text-anchor="middle" fill="#a9b1d6" font-size="11">24 owned public non-fork repos · All detected bytes</text>
-    <text x="240" y="267" text-anchor="middle" fill="#a9b1d6" font-size="11">Updated 2026-12-30 06:43 UTC · Refresh every 12 hours</text>
+    <text x="448" y="244" text-anchor="end" fill="#2ac3de" font-size="14">7.42%</text></g>
+    <text x="240" y="247" text-anchor="middle" fill="#a9b1d6" font-size="11">25 owned public non-fork repos · All detected bytes</text>
+    <text x="240" y="267" text-anchor="middle" fill="#a9b1d6" font-size="11">Updated 2026-12-30 19:40 UTC · Refresh every 12 hours</text>
   </g>
 </svg>
